@@ -135,6 +135,16 @@ In the second stage, a Qt-based graphical interface was integrated with the exis
 
 The commit history preserves both development stages.
 
+### Original Console Implementation
+
+The original standalone console version, prior to Qt integration,
+is available in the initial commit.
+
+[View the original console implementation](https://github.com/svettabuniatyan/tetris-cpp/tree/f1cd820)
+
+This version contains the original C++ implementation without
+Qt-specific modifications.
+
 ## AI Assistance
 
 AI assistance was used to develop the Qt graphical interface, visual design and integration with the existing C++ game logic, as permitted by the course requirements.
